@@ -219,6 +219,37 @@
     margin: 0;
   }
 
+  .cross-nav {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    margin-top: 16px;
+  }
+  .cross-nav h2 { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: var(--ink); }
+  .cross-nav-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .cross-link {
+    display: block;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--surface-sub);
+    font-size: 12px;
+    line-height: 1.45;
+  }
+  .cross-link:hover { border-color: var(--teal); background: var(--teal-soft); }
+  .cross-link.current { border-color: var(--teal-border); background: var(--teal-soft); }
+  .cross-link strong { display: block; font-size: 12.5px; color: var(--teal); margin-bottom: 2px; }
+  .cross-nav-sub { margin: 10px 0 0; font-size: 11.5px; color: var(--ink-3); }
+  .cross-nav-sub a { color: var(--teal); font-weight: 600; text-decoration: none; }
+  .cross-nav-sub a:hover { text-decoration: underline; }
+
   .footer {
     max-width: 1040px;
     width: 100%;
@@ -230,7 +261,7 @@
   }
 
   @media (max-width: 768px) {
-    .grid-2, .grid-3, .grid-4, .feature-grid { grid-template-columns: 1fr; }
+    .grid-2, .grid-3, .grid-4, .feature-grid, .cross-nav-grid { grid-template-columns: 1fr; }
     .header-inner { padding: 14px; }
     .main { padding: 12px 12px 36px; }
     .card { padding: 14px; }
@@ -385,6 +416,31 @@
       ※ 完全版・無料版ともに外部サーバーへのデータ送信は一切ありません（完全ローカル処理）。本ツールは計算補助・データ整形ツールであり、個別具体的な税務相談・申告代行は行いません。最終判断は国税庁・所轄税務署・税理士へご確認ください。
     </p>
   </section>
+  <!-- Creator Tools Lab Cross Navigation -->
+  <nav class="cross-nav" aria-label="Creator Tools Lab 無料ツール一覧">
+    <h2>Creator Tools Lab 無料ツール一覧（すべて登録不要・完全オフライン）</h2>
+    <div class="cross-nav-grid">
+      <a class="cross-link" href="https://bataboru-web.github.io/creator-fee-calc-lite-2026/">
+        <strong>1. 販路別 手数料＆手取り比較</strong>
+        BOOTH・note・Zenn・Brain・ココナラ・BASEの手取りと20万円ラインを即比較
+      </a>
+      <a class="cross-link" href="https://bataboru-web.github.io/streamer-calc-lite-2026/">
+        <strong>2. 配信者・VTuber 機材40万特例＆源泉徴収</strong>
+        スパチャWeb/iOS差・企業案件10.21%・令和8年4月改正40万円未満特例・家事按分
+      </a>
+      <a class="cross-link" href="https://bataboru-web.github.io/doujin-calc-lite-2026/">
+        <strong>3. 同人サークル 12/31棚卸し＆会場お釣り電卓</strong>
+        印刷損益分岐・期末棚卸高＆売上原価・電波ゼロで動くオフラインお釣り電卓
+      </a>
+      <a class="cross-link current" href="https://bataboru-web.github.io/vrc-revshare-calc-lite-2026/" aria-current="page">
+        <strong>4. VRChat・3D制作者 レベニューシェア分配（表示中）</strong>
+        共同制作の収益分配・BOOTH 5.6%+45円手取り早見表・3D制作PC 40万特例
+      </a>
+    </div>
+    <p class="cross-nav-sub">
+      完全版ラインナップ：<a href="https://creator-tax-kit.booth.pm/" target="_blank" rel="noopener noreferrer">BOOTHショップ（Creator Tools Lab）</a> ／ 独自CSV仕訳変換・チーム専用ツール制作：<a href="https://coconala.com/users/6475742" target="_blank" rel="noopener noreferrer">ココナラ個別カスタム窓口</a>
+    </p>
+  </nav>
 </main>
 
 <footer class="footer">
